@@ -1,16 +1,22 @@
-## Hi there 👋
+# Helmi Megdiche | AI & Mobile/Web Developer
 
-<!--
-**Helmi-Megdiche/Helmi-Megdiche** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
+- Computer Science student specialized in AI
+- Real-time plant and leaf detection project (Mobile/web)
+- AI intern at Elastic Solutions (validation certificate)
+- Passionate about solving engineering problems with innovative technology
 
-Here are some ideas to get you started:
+## 🌱 Featured Projects
+- Real-time Plant/Leaf Detection: Advanced mobile/web project with live demo, setup steps, and screenshots
+- AI Solutions Internship at Elastic: Details on the work and validation, with certificate link/badge
+- [Add more key repositories here]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills & Technologies
+- Artificial Intelligence
+- Mobile & Web Development (React, Flutter, etc.)
+- Python, JavaScript, cloud deployment,
+- Git, CI/CD, and collaborative development
+
+## 📫 Contact
+- LinkedIn: [Your LinkedIn URL]
+- Email: helmimegdiche07@gmail.com
