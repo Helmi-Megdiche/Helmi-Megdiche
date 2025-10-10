@@ -1,22 +1,21 @@
-# Helmi Megdiche | AI & Mobile/Web Developer
+💫 Hi, I'm Helmi Megdiche!
+AI & Full-Stack Developer
 
-## 👨‍💻 About Me
-- Computer Science student specialized in AI
-- Real-time plant and leaf detection project (Mobile/web)
-- AI intern at Elastic Solutions (validation certificate)
-- Passionate about solving engineering problems with innovative technology
+🎓 Computer Science Student @ ESPRIT | 💻 Passionate about AI, Blockchain & Embedded Systems
 
-## 🌱 Featured Projects
-- Real-time Plant/Leaf Detection: Advanced mobile/web project with live demo, setup steps, and screenshots
-- AI Solutions Internship at Elastic: Details on the work and validation, with certificate link/badge
-- [Add more key repositories here]
+🚀 About Me
+I'm a passionate software engineer specializing in AI development and full-stack applications. I love building innovative solutions that bridge cutting-edge technologies like artificial intelligence, blockchain, and embedded systems. With hands-on experience in real-time computer vision, mobile development, and cloud integration, I thrive on solving complex engineering challenges.
 
-## 🛠️ Skills & Technologies
-- Artificial Intelligence
-- Mobile & Web Development (React, Flutter, etc.)
-- Python, JavaScript, cloud deployment,
-- Git, CI/CD, and collaborative development
+🔭 Currently working on real-time object detection systems and AI-powered applications
+
+🌱 Learning advanced computer vision techniques and blockchain development
+
+💼 Open to internship opportunities in AI/ML and software engineering
+
+🏆 1st Prize Winner at Empower X-Hack 2025
+
+📫 How to reach me: helmimegdiche07@gmail.com
 
 ## 📫 Contact
-- LinkedIn: [Your LinkedIn URL]
+- LinkedIn: www.linkedin.com/in/megdiche-helmi
 - Email: helmimegdiche07@gmail.com
