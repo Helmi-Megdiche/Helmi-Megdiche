@@ -12,7 +12,6 @@ I'm a passionate software engineer specializing in AI development and full-stack
 
 💼 Open to internship opportunities in AI/ML and software engineering
 
-🏆 1st Prize Winner at Empower X-Hack 2025
 
 📫 How to reach me: helmimegdiche07@gmail.com
 
